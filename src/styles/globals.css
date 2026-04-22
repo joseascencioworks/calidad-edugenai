@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+body { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold
+           bg-blue-600 text-white hover:bg-blue-700 active:scale-95 transition-all
+           disabled:opacity-50 disabled:cursor-not-allowed shadow-sm;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold
+           bg-white border border-gray-200 text-gray-700 hover:bg-gray-50 active:scale-95 transition-all;
+  }
+  .input {
+    @apply w-full px-3.5 py-2.5 bg-white border border-gray-200 rounded-xl text-sm
+           outline-none focus:border-blue-400 focus:ring-4 focus:ring-blue-100
+           transition-all placeholder-gray-400;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-sm;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-[12px] font-bold;
+  }
+}
+
+/* Markdown styles for activity content */
+.activity-content h1 { font-size: 1.25rem; font-weight: 700; color: #1e1b4b; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 2px solid #eff6ff; }
+.activity-content h2 { font-size: 1rem; font-weight: 700; color: #1d4ed8; margin: 18px 0 8px; }
+.activity-content h3 { font-size: .9rem; font-weight: 700; color: #374151; margin: 14px 0 6px; }
+.activity-content p  { color: #4b5563; line-height: 1.75; margin-bottom: 10px; font-size: .9rem; }
+.activity-content ul { list-style: disc; margin: 0 0 10px 18px; }
+.activity-content ol { list-style: decimal; margin: 0 0 10px 18px; }
+.activity-content li { color: #4b5563; margin-bottom: 4px; font-size: .9rem; }
+.activity-content strong { font-weight: 700; color: #111827; }
+.activity-content blockquote { border-left: 3px solid #2563eb; padding: 8px 12px; background: #eff6ff; border-radius: 0 8px 8px 0; margin: 10px 0; }
+.activity-content table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .85rem; }
+.activity-content th { background: #eff6ff; color: #1e3a8a; font-weight: 700; padding: 8px 10px; text-align: left; border: 1px solid #bfdbfe; }
+.activity-content td { padding: 7px 10px; border: 1px solid #e5e7eb; color: #374151; }
+.activity-content tr:nth-child(even) td { background: #f9fafb; }
